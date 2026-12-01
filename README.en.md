@@ -2,11 +2,17 @@
 
 [中文](README.md) | **English**
 
+[![Release](https://img.shields.io/github/v/release/lxy239/dsh-translator)](https://github.com/lxy239/dsh-translator/releases)
+[![License](https://img.shields.io/github/license/lxy239/dsh-translator)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/lxy239/dsh-translator?style=social)](https://github.com/lxy239/dsh-translator)
+
 A DeepSeek Harness (DSH) plugin that translates the agent's **expanded reasoning** in real time with a **llama.cpp** model running on your local NVIDIA GPU, plus a sidebar **text translation workbench**. All inference happens on your machine — text never leaves your computer.
 
-![Settings page](docs/screenshots/settings-page.png)
+![Demo](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/demo.gif)
 
-![Translation workbench](docs/screenshots/translation-workbench.png)
+![Settings page](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/settings-page.png)
+
+![Translation workbench](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/translation-workbench.png)
 
 ## Features
 

@@ -2,11 +2,17 @@
 
 **中文** | [English](README.en.md)
 
+[![Release](https://img.shields.io/github/v/release/lxy239/dsh-translator)](https://github.com/lxy239/dsh-translator/releases)
+[![License](https://img.shields.io/github/license/lxy239/dsh-translator)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/lxy239/dsh-translator?style=social)](https://github.com/lxy239/dsh-translator)
+
 DeepSeek Harness（DSH）插件：调用本机 NVIDIA 显卡上的 **llama.cpp** 模型，**实时翻译 Agent 展开的思考内容**，并附带一个侧边栏**文本翻译工作台**。所有推理都在本机完成，文本不会离开你的电脑。
 
-![设置页](docs/screenshots/settings-page.png)
+![演示](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/demo.gif)
 
-![文本翻译工作台](docs/screenshots/translation-workbench.png)
+![设置页](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/settings-page.png)
+
+![文本翻译工作台](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/translation-workbench.png)
 
 ## 功能
 
