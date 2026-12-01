@@ -1,6 +1,6 @@
-**中文** | [English](README.en.md)
-
 # Local GPU Thinking Translator
+
+[中文](README.md) | **English**
 
 A DeepSeek Harness (DSH) plugin that translates the agent's **expanded reasoning** in real time with a **llama.cpp** model running on your local NVIDIA GPU, plus a sidebar **text translation workbench**. All inference happens on your machine — text never leaves your computer.
 
