@@ -1,4 +1,4 @@
-﻿# DSH bundle: local GPU thinking translator.
+# DSH bundle: local GPU thinking translator.
 #
 # Before installing, replace every <PLACEHOLDER> below (see README "Configuration"):
 #   <PATH_TO_LLAMA_CPP>  directory that contains llama-server.exe

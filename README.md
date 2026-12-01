@@ -1,4 +1,4 @@
-﻿# 本地显卡思考翻译 · Local GPU Thinking Translator
+# 本地显卡思考翻译 · Local GPU Thinking Translator
 
 **中文** | [English](README.en.md)
 

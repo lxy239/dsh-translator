@@ -1,4 +1,4 @@
-﻿# Local GPU Thinking Translator
+# Local GPU Thinking Translator
 
 [中文](README.md) | **English**
 
