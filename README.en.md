@@ -10,6 +10,8 @@ A DeepSeek Harness (DSH) plugin that translates the agent's **expanded reasoning
 
 ![Demo](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/demo.gif)
 
+🎬 [Watch the 46-second demo video (Chinese voice-over)](https://github.com/lxy239/dsh-translator/releases/download/v1.1.2/dsh-translator-demo.mp4)
+
 ![Settings page](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/settings-page.png)
 
 ![Translation workbench](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/translation-workbench.png)

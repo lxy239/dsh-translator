@@ -10,6 +10,8 @@ DeepSeek Harness（DSH）插件：调用本机 NVIDIA 显卡上的 **llama.cpp**
 
 ![演示](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/demo.gif)
 
+🎬 [观看 46 秒演示视频（含中文配音）](https://github.com/lxy239/dsh-translator/releases/download/v1.1.2/dsh-translator-demo.mp4)
+
 ![设置页](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/settings-page.png)
 
 ![文本翻译工作台](https://raw.githubusercontent.com/lxy239/dsh-translator/main/docs/screenshots/translation-workbench.png)
