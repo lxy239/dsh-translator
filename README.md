@@ -1,5 +1,7 @@
 # 本地显卡思考翻译 · Local GPU Thinking Translator
 
+**中文** | [English](README.en.md)
+
 DeepSeek Harness（DSH）插件：调用本机 NVIDIA 显卡上的 **llama.cpp** 模型，**实时翻译 Agent 展开的思考内容**，并附带一个侧边栏**文本翻译工作台**。所有推理都在本机完成，文本不会离开你的电脑。
 
 ![设置页](docs/screenshots/settings-page.png)

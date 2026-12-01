@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 — 2026-12-01
+
+- Added a full English README (`README.en.md`) with a language switcher in both
+  READMEs.
+
 ## 1.1.0 — 2026-12-01
 
 - Added Tencent Hunyuan **Hy-MT3-1.8B** support (`promptMode: hy-mt3`): documented
