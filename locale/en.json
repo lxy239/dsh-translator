@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "Local GPU Thinking Translator",
+    "description": "Translates the agent's expanded reasoning into your language in real time with a local llama.cpp model on your NVIDIA GPU. The sidebar “Local translation” page holds the auto-translate toggle, model switching, and a pasted-text translation workbench."
+  },
+  "gpuReady": "Local GPU",
+  "gpuWaiting": "Local GPU not ready",
+  "offline": "The local translation service is not reachable. Start it or enable autoStart in the plugin config.",
+  "starting": "Starting the local GPU model…",
+  "translating": "Translating…",
+  "failed": "Translation failed",
+  "retry": "Retry",
+  "showOriginal": "Show original",
+  "showTranslation": "Show translation",
+  "chineseSource": "The source is already Chinese; nothing to translate.",
+  "noBackend": "Backend unavailable"
+}

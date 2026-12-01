@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "title": "本地显卡思考翻译",
+    "description": "调用本机 NVIDIA 显卡上的 llama.cpp 模型，实时翻译 Agent 展开的思考内容；侧边栏「本地翻译」页提供自动翻译开关、模型切换与粘贴文本的翻译工作台。"
+  },
+  "gpuReady": "本地显卡",
+  "gpuWaiting": "本地显卡未就绪",
+  "offline": "本地翻译服务未连接：请启动服务，或在插件配置中开启 autoStart。",
+  "starting": "正在加载本地显卡模型…",
+  "translating": "翻译中…",
+  "failed": "翻译失败",
+  "retry": "重试",
+  "showOriginal": "显示原文",
+  "showTranslation": "显示译文",
+  "chineseSource": "原文已是中文，无需翻译。",
+  "noBackend": "后端不可用"
+}

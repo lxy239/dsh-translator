@@ -1,0 +1,70 @@
+# DSH bundle: local GPU thinking translator.
+#
+# Before installing, replace every <PLACEHOLDER> below (see README "Configuration"):
+#   <PATH_TO_LLAMA_CPP>  directory that contains llama-server.exe
+#   <PATH_TO_STATE>      directory for the persisted model choice
+#   <PATH_TO_MODELS>     directory that contains the GGUF files
+#
+# `{model}` in `args` is replaced with the selected model path at runtime.
+# `--jinja` is required by the Hy-MT3 chat template (harmless for other models).
+- insert:
+    - id: local-gpu-thinking-translator
+      name: 'dsh-local-gpu-thinking-translator'
+      config:
+        # 'openai' talks to llama-server's OpenAI-compatible API.
+        api: openai
+        baseUrl: http://127.0.0.1:8766
+        # Destination language for translated reasoning.
+        targetLanguage: zh-CN
+        # Spawn llama-server automatically when it is not reachable.
+        autoStart: true
+        command: '<PATH_TO_LLAMA_CPP>\llama-server.exe'
+        serverCwd: '<PATH_TO_LLAMA_CPP>'
+        stateFile: '<PATH_TO_STATE>\thinking-translator-state.json'
+        models:
+          - id: fast
+            label: 'Qwen2.5-1.5B · 快速'
+            hint: '极速 — 短句通常 0.2 秒内'
+            path: '<PATH_TO_MODELS>\qwen2.5-1.5b-instruct-q4_k_m.gguf'
+          - id: quality
+            label: 'Qwen2.5-3B · 高质量'
+            hint: '高质量 — 适合更细腻的文本'
+            path: '<PATH_TO_MODELS>\Qwen2.5-3B-Instruct-Q4_K_M.gguf'
+          - id: hunyuan
+            label: '腾讯混元 HY-MT1.5-1.8B · 翻译专用'
+            hint: '翻译专用 — 33 语种互译，1.8B 轻量'
+            promptMode: specialized
+            path: '<PATH_TO_MODELS>\HY-MT1.5-1.8B-Q4_K_M.gguf'
+          - id: hymt3
+            label: '腾讯混元 Hy-MT3-1.8B · 新一代翻译'
+            hint: '102 语种 · 支持术语约束，准确度更高'
+            promptMode: hy-mt3
+            path: '<PATH_TO_MODELS>\Hy-MT3-1.8B-Q4_K_M.gguf'
+        args:
+          - '-m'
+          - '{model}'
+          - '--host'
+          - '127.0.0.1'
+          - '--port'
+          - '8766'
+          - '--no-webui'
+          - '--parallel'
+          - '2'
+          - '-fa'
+          - 'on'
+          - '--jinja'
+          - '-ngl'
+          - '99'
+          - '-c'
+          - '4096'
+          - '--metrics'
+          # Unload the model from the GPU after one idle minute; the next
+          # translation request wakes it automatically (~1 s reload).
+          - '--sleep-idle-seconds'
+          - '60'
+        # Seconds to wait for a spawned service before reporting a timeout.
+        startTimeoutMs: 240000
+        # Per-request timeout for one translation call.
+        requestTimeoutMs: 60000
+        # Verify protected tokens/glossary and retry once when needed.
+        accuracyRetry: true
