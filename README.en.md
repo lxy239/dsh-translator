@@ -1,4 +1,4 @@
-# Local GPU Thinking Translator
+﻿# Local GPU Thinking Translator
 
 [中文](README.md) | **English**
 
@@ -139,7 +139,7 @@ Default args: `--parallel 2` pairs with the two client requests; `-fa on` enable
 ## Repository layout
 
 ```
-dsh-local-gpu-thinking-translator/
+dsh-translator/
 ├── index.js              # Host plugin (routes, llama-server lifecycle, translation + verification)
 ├── client.js             # Web client (reasoning translation, sidebar page, workbench)
 ├── cordis.patch.yml      # DSH loader patch (installation config with placeholder paths)
@@ -158,3 +158,4 @@ dsh-local-gpu-thinking-translator/
 ## License
 
 MIT — see [LICENSE](LICENSE). Chinese documentation: [README.md](README.md).
+

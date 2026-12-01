@@ -1,4 +1,4 @@
-# DSH bundle: local GPU thinking translator.
+﻿# DSH bundle: local GPU thinking translator.
 #
 # Before installing, replace every <PLACEHOLDER> below (see README "Configuration"):
 #   <PATH_TO_LLAMA_CPP>  directory that contains llama-server.exe
@@ -9,7 +9,7 @@
 # `--jinja` is required by the Hy-MT3 chat template (harmless for other models).
 - insert:
     - id: local-gpu-thinking-translator
-      name: 'dsh-local-gpu-thinking-translator'
+      name: 'dsh-translator'
       config:
         # 'openai' talks to llama-server's OpenAI-compatible API.
         api: openai
@@ -68,3 +68,4 @@
         requestTimeoutMs: 60000
         # Verify protected tokens/glossary and retry once when needed.
         accuracyRetry: true
+

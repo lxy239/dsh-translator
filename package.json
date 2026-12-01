@@ -1,48 +1,48 @@
-{
-  "name": "dsh-local-gpu-thinking-translator",
-  "version": "1.1.1",
-  "type": "module",
-  "description": "Real-time translation of the DSH agent's reasoning with a local llama.cpp model on your NVIDIA GPU, plus a sidebar translation workbench.",
-  "license": "MIT",
-  "keywords": [
-    "dsh",
-    "deepseek-harness",
-    "plugin",
-    "translation",
-    "llama.cpp",
-    "local-llm",
-    "nvidia",
-    "reasoning"
-  ],
-  "icon": "./icon.svg",
-  "exports": {
-    ".": "./index.js",
-    "./client": "./client.js",
-    "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
-  },
-  "files": [
-    "index.js",
-    "client.js",
-    "cordis.patch.yml",
-    "locale/*.json",
-    "icon.svg",
-    "docs",
-    "README.md",
-    "README.en.md",
-    "LICENSE"
-  ],
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    },
-    "client": {
-      "platform": "web",
-      "immediately": true,
-      "inject": [
-        "@deepseek-ai/dsh-client-ui-chat",
-        "@deepseek-ai/dsh-client-locale"
-      ]
-    }
-  }
+﻿{
+    "name":  "dsh-translator",
+    "version":  "1.1.2",
+    "type":  "module",
+    "description":  "Real-time translation of the DSH agent\u0027s reasoning with a local llama.cpp model on your NVIDIA GPU, plus a sidebar translation workbench.",
+    "license":  "MIT",
+    "keywords":  [
+                     "dsh",
+                     "deepseek-harness",
+                     "plugin",
+                     "translation",
+                     "llama.cpp",
+                     "local-llm",
+                     "nvidia",
+                     "reasoning"
+                 ],
+    "icon":  "./icon.svg",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "locale/*.json",
+                  "icon.svg",
+                  "docs",
+                  "README.md",
+                  "README.en.md",
+                  "LICENSE"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-chat",
+                                              "@deepseek-ai/dsh-client-locale"
+                                          ]
+                           }
+            }
 }

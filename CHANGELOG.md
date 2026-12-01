@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 — 2026-12-01
+
+- Renamed the repository/package to `dsh-translator` (shorter clone/install path);
+  the old GitHub URL redirects automatically.
+
 ## 1.1.1 — 2026-12-01
 
 - Added a full English README (`README.en.md`) with a language switcher in both
@@ -29,3 +34,4 @@
 
 - Initial local GPU translation plugin for DSH: reasoning body translation,
   model autoStart, per-sentence streaming translation.
+

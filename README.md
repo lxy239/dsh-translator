@@ -1,4 +1,4 @@
-# 本地显卡思考翻译 · Local GPU Thinking Translator
+﻿# 本地显卡思考翻译 · Local GPU Thinking Translator
 
 **中文** | [English](README.en.md)
 
@@ -140,7 +140,7 @@ curl.exe -L -o C:\models\Qwen2.5-3B-Instruct-Q4_K_M.gguf `
 ## 目录结构
 
 ```
-dsh-local-gpu-thinking-translator/
+dsh-translator/
 ├── index.js              # Host 插件（路由、llama-server 生命周期、翻译与校验）
 ├── client.js             # Web Client（思考翻译、侧边栏设置页、工作台）
 ├── cordis.patch.yml      # DSH loader patch（安装配置，含占位路径）
@@ -171,3 +171,4 @@ All inference stays on your machine. See the Chinese sections above for the full
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
