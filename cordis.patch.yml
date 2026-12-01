@@ -9,7 +9,7 @@
 # `--jinja` is required by the Hy-MT3 chat template (harmless for other models).
 - insert:
     - id: local-gpu-thinking-translator
-      name: 'dsh-translator'
+      name: 'dsh-local-translator'
       config:
         # 'openai' talks to llama-server's OpenAI-compatible API.
         api: openai
